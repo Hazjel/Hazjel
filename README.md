@@ -28,7 +28,7 @@ infra       mysql · mongodb · chroma · docker · jenkins · git
 
 ### `› recently pushed`
 
-- **[marketplace](https://github.com/Hazjel/marketplace)** · 3 Dec 2026<br>Multi-vendor e-commerce marketplace: Laravel 12 API, Vue 3 buyer and seller apps, FastAPI services for an Ollama/Qwen chat assistant and product recommendations.
+- **[marketplace](https://github.com/Hazjel/marketplace)** · 4 Dec 2026<br>Multi-vendor e-commerce marketplace: Laravel 12 API, Vue 3 buyer and seller apps, FastAPI services for an Ollama/Qwen chat assistant and product recommendations.
 - **[pair-sulawesi-sketch](https://github.com/Hazjel/pair-sulawesi-sketch)** · 23 Nov 2026<br>Sketsa dasbor PAIR Sulawesi - DATA CONTOH, bukan hasil survei
 - **[dashboard-kapal](https://github.com/Hazjel/dashboard-kapal)** · 23 Nov 2026<br>Dashboard pelacakan kapal: jalur pelayaran dunia (Benden 2022, CC BY 4.0) dengan kapal simulasi, dibuat dengan D3
 
@@ -41,4 +41,4 @@ infra       mysql · mongodb · chroma · docker · jenkins · git
 Open to Software Engineering, Data, and AI internships.
 [LinkedIn](https://linkedin.com/in/jianhazel) · [sihazel.com](https://sihazel.com)
 
-<sub>This page rebuilds itself every day from the GitHub API. Last run 3 December 2026.</sub>
+<sub>This page rebuilds itself every day from the GitHub API. Last run 4 December 2026.</sub>
