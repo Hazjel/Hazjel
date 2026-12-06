@@ -28,9 +28,9 @@ infra       mysql · mongodb · chroma · docker · jenkins · git
 
 ### `› recently pushed`
 
+- **[marketplace-mobile](https://github.com/Hazjel/marketplace-mobile)** · 5 Dec 2026<br>Flutter mobile client for the Blukios marketplace: clean architecture, Dio, Provider, GoRouter, and secure token storage against the Laravel 12 API.
 - **[marketplace](https://github.com/Hazjel/marketplace)** · 4 Dec 2026<br>Multi-vendor e-commerce marketplace: Laravel 12 API, Vue 3 buyer and seller apps, FastAPI services for an Ollama/Qwen chat assistant and product recommendations.
 - **[sistem-rekomendasi-destinasi-wisata-jakarta](https://github.com/Hazjel/sistem-rekomendasi-destinasi-wisata-jakarta)** · 4 Dec 2026<br>Multi-day tourist itinerary recommender for Jakarta: content-based filtering over 166 venues and 412K real check-ins, with GWO-TS, GA, and PSO route optimization.
-- **[pair-sulawesi-sketch](https://github.com/Hazjel/pair-sulawesi-sketch)** · 23 Nov 2026<br>Sketsa dasbor PAIR Sulawesi - DATA CONTOH, bukan hasil survei
 
 ### `› contributions`
 
@@ -41,4 +41,4 @@ infra       mysql · mongodb · chroma · docker · jenkins · git
 Open to Software Engineering, Data, and AI internships.
 [LinkedIn](https://linkedin.com/in/jianhazel) · [sihazel.com](https://sihazel.com)
 
-<sub>This page rebuilds itself every day from the GitHub API. Last run 5 December 2026.</sub>
+<sub>This page rebuilds itself every day from the GitHub API. Last run 6 December 2026.</sub>
