@@ -28,8 +28,8 @@ infra       mysql · mongodb · chroma · docker · jenkins · git
 
 ### `› recently pushed`
 
-- **[asisten-resep-qwen](https://github.com/Hazjel/asisten-resep-qwen)** · 22 Dec 2026<br>Chatbot resep masakan rumahan Indonesia: Qwen2.5-1.5B-Instruct + QLoRA (Unsloth), Ollama, Gradio.
-- **[indonesia-earthquake-pipeline](https://github.com/Hazjel/indonesia-earthquake-pipeline)** · 17 Dec 2026<br>ELT pipeline for Indonesian earthquakes (USGS + BMKG): Python, PostgreSQL/PostGIS, dbt, Airflow, Streamlit
+- **[indonesia-earthquake-pipeline](https://github.com/Hazjel/indonesia-earthquake-pipeline)** · 24 Dec 2026<br>ELT pipeline for Indonesian earthquakes (USGS + BMKG): Python, PostgreSQL/PostGIS, dbt, Airflow, Streamlit
+- **[asisten-resep-qwen](https://github.com/Hazjel/asisten-resep-qwen)** · 24 Dec 2026<br>Chatbot resep masakan rumahan Indonesia: Qwen2.5-1.5B-Instruct + QLoRA (Unsloth), Ollama, Gradio.
 - **[brset-fusion-code](https://github.com/Hazjel/brset-fusion-code)** · 10 Dec 2026<br>Patient-level evaluation code for referable diabetic retinopathy classifiers on BRSET (frozen foundation models, fine-tuned CNN, external validation on mBRSET)
 
 ### `› contributions`
@@ -41,4 +41,4 @@ infra       mysql · mongodb · chroma · docker · jenkins · git
 Open to Software Engineering, Data, and AI internships.
 [LinkedIn](https://linkedin.com/in/jianhazel) · [sihazel.com](https://sihazel.com)
 
-<sub>This page rebuilds itself every day from the GitHub API. Last run 24 December 2026.</sub>
+<sub>This page rebuilds itself every day from the GitHub API. Last run 25 December 2026.</sub>
