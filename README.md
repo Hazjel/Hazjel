@@ -28,7 +28,7 @@ infra       mysql · mongodb · chroma · docker · jenkins · git
 
 ### `› recently pushed`
 
-- **[indonesia-earthquake-pipeline](https://github.com/Hazjel/indonesia-earthquake-pipeline)** · 30 Dec 2026<br>ELT pipeline for Indonesian earthquakes (USGS + BMKG): Python, PostgreSQL/PostGIS, dbt, Airflow, Streamlit
+- **[indonesia-earthquake-pipeline](https://github.com/Hazjel/indonesia-earthquake-pipeline)** · 1 Jan 2027<br>ELT pipeline for Indonesian earthquakes (USGS + BMKG): Python, PostgreSQL/PostGIS, dbt, Airflow, Streamlit
 - **[marketplace-mobile](https://github.com/Hazjel/marketplace-mobile)** · 30 Dec 2026<br>Flutter mobile client for the Blukios marketplace: clean architecture, Dio, Provider, GoRouter, and secure token storage against the Laravel 12 API.
 - **[asisten-resep-qwen](https://github.com/Hazjel/asisten-resep-qwen)** · 29 Dec 2026<br>Chatbot resep masakan rumahan Indonesia: Qwen2.5-1.5B-Instruct + QLoRA (Unsloth), Ollama, Gradio.
 
@@ -41,4 +41,4 @@ infra       mysql · mongodb · chroma · docker · jenkins · git
 Open to Software Engineering, Data, and AI internships.
 [LinkedIn](https://linkedin.com/in/jianhazel) · [sihazel.com](https://sihazel.com)
 
-<sub>This page rebuilds itself every day from the GitHub API. Last run 31 December 2026.</sub>
+<sub>This page rebuilds itself every day from the GitHub API. Last run 1 January 2027.</sub>
